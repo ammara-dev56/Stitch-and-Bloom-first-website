@@ -1,0 +1,122 @@
+.main{
+    background: url("bc-0001")no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    background-position: 50% 50%;
+    margin-bottom: 20;
+    
+}
+h1{
+    text-align: center;
+    padding: 5;
+    margin-bottom: 5;
+    margin-top: 5;
+    font-size: 90px;
+}
+h2{
+    text-align: center;
+    padding: 100px;
+    margin-top: 5;
+    margin-bottom: 5;
+    font-size: 70px;
+}
+#a{
+    text-align: center ;
+    padding: 80px;
+}
+
+.B {
+  width: 450px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #444;
+  font-size: 14px;
+}
+
+
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #e392d9;
+  outline: none;
+  box-shadow: 0 0 5px rgba(227, 146, 217, 0.4);
+}
+
+.A {
+  width: 100%;
+  padding: 12px;
+  background: #e392d9;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #d06dc8;
+}
+h1 {
+      text-align: center;
+      color: #5a2a27;
+      margin-bottom: 30px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .gallery-item {
+      text-align: center;
+      width: 200px;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      border-radius: 10px;
+      height: 250px;
+      object-fit: cover;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .gallery-item img:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-item p {
+      margin-top: 8px;
+      font-weight: bold;
+      color: #b84a62;
+    }
+
+    @media(max-width: 600px) {
+      .gallery-item {
+        width: 90%;
+      }
+    }
